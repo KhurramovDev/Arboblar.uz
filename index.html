@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="O'zbekiston arboblari - O'zbekiston taraqqiyotiga hissa qo'shgan taniqli insonlar haqida ma'lumot beruvchi ma'rifiy sayt.">
+    <title>Arboblar.uz – O'zbekiston arboblari</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <img src="https://arboblar.uz/frontend/images/logo.png" alt="Arboblar.uz Logo" style="height: 55px; width: auto;">
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link active">Bosh sahifa</a>
+                </li>
+                <li class="nav-item">
+                    <a href="yangiliklar/yangiliklar.html" class="nav-link">Yangiliklar</a>
+                </li>
+                <li class="nav-item">
+                    <a href="arboblar/arboblar.html" class="nav-link">Arboblar</a>
+                </li>
+                <li class="nav-item">
+                    <a href="loyha-haqida/loyha_haqida.html" class="nav-link">Loyha haqida</a>
+                </li>
+            </ul>
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Arboblarni qidirish..." autocomplete="off">
+                <button id="search-btn" type="button">Izlash</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-badge">Ma'rifiy resurs</span>
+                <h1>O'zbekiston arboblari</h1>
+                <p>«O'zbekiston arboblari» veb-sayti O'zbekiston taraqqiyotiga hissa qo'shgan taniqli insonlar haqida ma'lumot beradi. Ushbu sayt ilmiy-ommabop, ma'rifiy va ta'limiy resursdir.</p>
+                <div class="hero-buttons">
+                    <a href="arboblar/arboblar.html" class="hero-btn-primary">Arboblarni ko'rish</a>
+                    <a href="loyha-haqida/loyha_haqida.html" class="hero-btn-secondary">Loyha haqida</a>
+                </div>
+            </div>
+            <div class="hero-hexagons">
+                <div class="hex-grid">
+                    <div class="hex-row">
+                        <div class="hex"><img src="./imges/Alisher-navoiy.jfif" alt="Alisher Navoiy"></div>
+                        <div class="hex"><img src="./imges/Amir-temur.jfif" alt="Amir Temur"></div>
+                    </div>
+                    <div class="hex-row offset">
+                        <div class="hex"><img src="./imges/mirzo-ulugbek.jfif" alt="Mirzo Ulug'bek"></div>
+                        <div class="hex"><img src="./imges/abu-rayhon-beruniy.jfif" alt="Abu Rayhon Beruniy"></div>
+                        <div class="hex"><img src="./imges/abu-ali-ibn-sino.jfif" alt="Abu Ali ibn Sino"></div>
+                    </div>
+                    <div class="hex-row">
+                        <div class="hex"><img src="./imges/al-xorazmiy.jfif" alt="Al-Xorazmiy"></div>
+                        <div class="hex"><img src="./imges/ahmad-al-fargoniy.jfif" alt="Ahmad Farg'oniy"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MASHHUR ARBOBLAR -->
+    <section class="persons">
+        <div class="section-header">
+            <span class="section-label">Taniqlilar</span>
+            <h2>Mashhur arboblar</h2>
+            <p>O'zbekiston tarixiga o'chmas iz qoldirgan ulug' insonlar</p>
+        </div>
+        <div class="cards">
+            <div class="card">
+                <div class="card-img-wrap">
+                    <img src="./imges/Alisher-navoiy.jfif" alt="Alisher Navoiy">
+                </div>
+                <div class="card-body">
+                    <span class="card-category">Shoirlar</span>
+                    <h3>Alisher Navoiy</h3>
+                    <p>9 fevral 1441 – Buyuk shoir va mutafakkir, davlat arbobi.</p>
+                    <a href="./arboblar/alisher-navoiy.html" class="card-btn">Batafsil →</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img-wrap">
+                    <img src="./imges/Amir-temur.jfif" alt="Amir Temur">
+                </div>
+                <div class="card-body">
+                    <span class="card-category">Hukmdorlar</span>
+                    <h3>Amir Temur</h3>
+                    <p>9 aprel 1336 – Buyuk hukmdor va sarkarda.</p>
+                    <a href="./arboblar/amir-temur.html" class="card-btn">Batafsil →</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img-wrap">
+                    <img src="./imges/mirzo-ulugbek.jfif" alt="Mirzo Ulug'bek">
+                </div>
+                <div class="card-body">
+                    <span class="card-category">Astronomlar</span>
+                    <h3>Mirzo Ulug'bek</h3>
+                    <p>22 mart 1394 – Buyuk astronom va matematik.</p>
+                    <a href="./arboblar/mirzo-ulugbek.html" class="card-btn">Batafsil →</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img-wrap">
+                    <img src="./imges/abu-rayhon-beruniy.jfif" alt="Abu Rayhon Beruniy">
+                </div>
+                <div class="card-body">
+                    <span class="card-category">Olimlar</span>
+                    <h3>Abu Rayhon Beruniy</h3>
+                    <p>4 sentyabr 973 – Buyuk olim va faylasuf.</p>
+                    <a href="./arboblar/abu-rayhon-beruniy.html" class="card-btn">Batafsil →</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img-wrap">
+                    <img src="./imges/abu-ali-ibn-sino.jfif" alt="Abu Ali ibn Sino">
+                </div>
+                <div class="card-body">
+                    <span class="card-category">Tabibllar</span>
+                    <h3>Abu Ali ibn Sino</h3>
+                    <p>980-yil – Buyuk tabib, faylasuf va ensiklopedik olim.</p>
+                    <a href="./arboblar/abu-ali-ibn-sino.html" class="card-btn">Batafsil →</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img-wrap">
+                    <img src="./imges/al-xorazmiy.jfif" alt="Al-Xorazmiy">
+                </div>
+                <div class="card-body">
+                    <span class="card-category">Matematiklar</span>
+                    <h3>Al-Xorazmiy</h3>
+                    <p>783-yil – Algebra fanining asoschisi, buyuk matematik.</p>
+                    <a href="./arboblar/al-xorazmiy.html" class="card-btn">Batafsil →</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img-wrap">
+                    <img src="./imges/ahmad-al-fargoniy.jfif" alt="Ahmad Farg'oniy">
+                </div>
+                <div class="card-body">
+                    <span class="card-category">Astronomlar</span>
+                    <h3>Ahmad Farg'oniy</h3>
+                    <p>797-yil – Mashhur astronom va geograf olim.</p>
+                    <a href="./arboblar/ahmad-fargoniy.html" class="card-btn">Batafsil →</a>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-img-wrap">
+                    <img src="./imges/Bahouddin Naqshband.jfif" alt="Bahouddin Naqshband">
+                </div>
+                <div class="card-body">
+                    <span class="card-category">Tasavvuf</span>
+                    <h3>Bahouddin Naqshband</h3>
+                    <p>1318-yil – Tasavvuf ilmining yirik namoyandasi.</p>
+                    <a href="./arboblar/bahouddin-naqshband.html" class="card-btn">Batafsil →</a>
+                </div>
+            </div>
+        </div>
+        <div class="section-footer">
+            <a href="./arboblar/arboblar.html" class="see-all-btn">Barchasini ko'rish →</a>
+        </div>
+    </section>
+
+    <!-- TUG'ILGAN KUNLAR -->
+    <section class="birthdays">
+        <div class="section-header">
+            <span class="section-label">Yillik nishonlar</span>
+            <h2>Tug'ilgan kunlar</h2>
+            <p>Bu oy va bugun tavalludini nishonlovchi arboblar</p>
+        </div>
+        <div class="birthday-wrapper">
+
+            <!-- BUGUN -->
+            <div class="birthday-left">
+                <div class="birthday-box">
+                    <img src="./imges/Otaev Rahimjon Otauli.jfif" alt="Otaev Rahimjon Otauli">
+                    <div class="birthday-info">
+                        <h2>Bugun:</h2>
+                        <span class="role">Yozuvchilar</span>
+                        <h3>Otaev Rahimjon Otauli</h3>
+                        <p class="age">Bugun tavalludining 77 yilligi</p>
+                        <p class="desc">
+                            Otauli 1949 yil 3 aprel, Qozog'iston hududida tug'ilgan.
+                            O'zbekiston yozuvchisi, tarjimon va publitsist sifatida tanilgan.
+                        </p>
+                        <a href="#" class="card-btn">Batafsil →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SHU OYDA -->
+            <div class="birthday-right">
+                <h2>Shu oyda tug'ilganlar</h2>
+                <div class="month-list">
+                    <div class="month-item">
+                        <div class="month-item-dot"></div>
+                        <div>
+                            <h4>Hoshimov O'tkir</h4>
+                            <p>4 aprel 1941</p>
+                        </div>
+                    </div>
+                    <div class="month-item">
+                        <div class="month-item-dot"></div>
+                        <div>
+                            <h4>Muhitdinov Jaloliddin</h4>
+                            <p>5 aprel 1941</p>
+                        </div>
+                    </div>
+                    <div class="month-item">
+                        <div class="month-item-dot"></div>
+                        <div>
+                            <h4>Abdullayeva Munavvara</h4>
+                            <p>5 aprel 1950</p>
+                        </div>
+                    </div>
+                    <div class="month-item">
+                        <div class="month-item-dot"></div>
+                        <div>
+                            <h4>Amir Temur</h4>
+                            <p>9 aprel 1336</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- YANGILIKLAR -->
+    <section class="news">
+        <div class="section-header">
+            <span class="section-label">So'nggi yangiliklar</span>
+            <h2>Yangiliklar</h2>
+            <p>O'zbekiston arboblariga oid eng yangi xabarlar</p>
+        </div>
+        <div class="news-cards">
+            <div class="news-card">
+                <div class="news-date">4 oktabr 2018</div>
+                <h3>Xitoy Xalq Respublikasi o'zbek olimini taqdirladi</h3>
+                <p>Toshkentdagi Xitoy Xalq Respublikasi Shinjon fizika va kimyo instituti tavsiyasi bo'yicha Sh.Saqdullaev Toshkentda "Do'stlik" mukofoti bilan taqdirlandi.</p>
+                <a href="./yangiliklar/xitoy-taqdiri.html" class="card-btn">Batafsil →</a>
+            </div>
+            <div class="news-card">
+                <div class="news-date">24 avgust 2018</div>
+                <h3>Halima Xudoyberdiyeva vafot etdi</h3>
+                <p>O'zbekiston xalq shoiri, atoqli jamoat arbobi Halima Xudoyberdiyeva 17-avgust kuni 71 yoshida vafot etdi.</p>
+                <a href="./yangiliklar/halima-vafot.html" class="card-btn">Batafsil →</a>
+            </div>
+            <div class="news-card">
+                <div class="news-date">27 iyul 2018</div>
+                <h3>O'zbekiston Fanlar akademiyasining faol a'zosi Rufat Mahkamov vafot etdi</h3>
+                <p>O'zbekistonda ilm-fan rivojiga katta hissa qo'shdi.</p>
+                <a href="./yangiliklar/rufat-vafot.html" class="card-btn">Batafsil →</a>
+            </div>
+            <div class="news-card">
+                <div class="news-date">12 may 2021</div>
+                <h3>O'zbekistonlik olim xalqaro mukofotga sazovor bo'ldi</h3>
+                <p>O'zbekistonlik yosh olim xalqaro ilmiy tanlovda g'olib chiqib, innovatsion ishlanmasi uchun maxsus mukofot bilan taqdirlandi.</p>
+                <a href="./yangiliklar/olim-mukofot.html" class="card-btn">Batafsil →</a>
+            </div>
+            <div class="news-card">
+                <div class="news-date">3 mart 2022</div>
+                <h3>Yangi tarixiy muzey ochildi</h3>
+                <p>Toshkent shahrida O'zbekiston tarixiga bag'ishlangan zamonaviy muzey ochilib, unda yuzlab noyob eksponatlar namoyish etildi.</p>
+                <a href="./yangiliklar/muzey.html" class="card-btn">Batafsil →</a>
+            </div>
+            <div class="news-card">
+                <div class="news-date">22 mart 2023</div>
+                <h3>Mirzo Ulug'bek merosi keng nishonlandi</h3>
+                <p>Buyuk astronom Mirzo Ulug'bek tavalludining yubileyi munosabati bilan respublika bo'ylab ilmiy konferensiyalar tashkil etildi.</p>
+                <a href="./yangiliklar/ulugbek.html" class="card-btn">Batafsil →</a>
+            </div>
+        </div>
+        <div class="section-footer">
+            <a href="./yangiliklar/yangiliklar.html" class="see-all-btn">Barcha yangiliklarni ko'rish →</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="https://arboblar.uz/frontend/images/logo.png" alt="Arboblar.uz" style="height: 50px; width: auto;">
+                <p>O'zbekiston arboblariga bag'ishlangan<br>ma'rifiy va ta'limiy resurs.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Sahifalar</h4>
+                <ul>
+                    <li><a href="index.html">Bosh sahifa</a></li>
+                    <li><a href="yangiliklar/yangiliklar.html">Yangiliklar</a></li>
+                    <li><a href="arboblar/arboblar.html">Arboblar</a></li>
+                    <li><a href="loyha-haqida/loyha_haqida.html">Loyha haqida</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Kategoriyalar</h4>
+                <ul>
+                    <li><a href="#">Shoirlar</a></li>
+                    <li><a href="#">Olimlar</a></li>
+                    <li><a href="#">Hukmdorlar</a></li>
+                    <li><a href="#">Tasavvuf</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Arboblar.uz. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>

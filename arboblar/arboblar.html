@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="O'zbekiston tarixi va madaniyatiga hissa qo'shgan barcha mashhur arboblar ro'yxati.">
+    <title>Arboblar – Arboblar.uz</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="arboblar.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <img src="https://arboblar.uz/frontend/images/logo.png" alt="Arboblar.uz Logo">
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="../index.html" class="nav-link">Bosh sahifa</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../yangiliklar/yangiliklar.html" class="nav-link">Yangiliklar</a>
+                </li>
+                <li class="nav-item">
+                    <a href="arboblar.html" class="nav-link active">Arboblar</a>
+                </li>
+                <li class="nav-item">
+                    <a href="../loyha-haqida/loyha_haqida.html" class="nav-link">Loyha haqida</a>
+                </li>
+            </ul>
+            <div class="search-box">
+                <input type="text" id="search-input" placeholder="Arboblarni qidirish..." autocomplete="off">
+                <button id="search-btn" type="button">Izlash</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <div class="page-header">
+        <div class="page-header-overlay"></div>
+        <div class="page-header-content">
+            <span class="page-breadcrumb"><a href="../index.html">Bosh sahifa</a> / Arboblar</span>
+            <h1>Mashhur arboblar</h1>
+            <p>O'zbekiston tarixi va madaniyatiga o'chmas iz qoldirgan ulug' insonlar</p>
+        </div>
+    </div>
+
+    <!-- FILTER BAR -->
+    <div class="filter-bar">
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">Barchasi</button>
+            <button class="filter-btn" data-filter="shoir">Shoirlar</button>
+            <button class="filter-btn" data-filter="olim">Olimlar</button>
+            <button class="filter-btn" data-filter="hukmdor">Hukmdorlar</button>
+            <button class="filter-btn" data-filter="matematik">Matematiklar</button>
+            <button class="filter-btn" data-filter="astronom">Astronomlar</button>
+            <button class="filter-btn" data-filter="tasavvuf">Tasavvuf</button>
+        </div>
+    </div>
+
+    <!-- ARBOBLAR SECTION -->
+    <section class="arboblar-section">
+        <div class="cards">
+            <div class="card" data-category="shoir">
+                <div class="card-img-wrap">
+                    <img src="../imges/Alisher-navoiy.jfif" alt="Alisher Navoiy">
+                </div>
+                <div class="card-body">
+                    <span class="card-category">Shoirlar</span>
+                    <h3>Alisher Navoiy</h3>
+                    <p>9 fevral 1441 – Buyuk shoir va mutafakkir, davlat arbobi.</p>
+                    <a href="alisher-navoiy.html" class="card-btn">Batafsil →</a>
+                </div>
+            </div>
+
+            <div class="card" data-category="hukmdor">
+                <div class="card-img-wrap">
+                    <img src="../imges/Amir-temur.jfif" alt="Amir Temur">
+                </div>
+                <div class="card-body">
+                    <span class="card-category">Hukmdorlar</span>
+                    <h3>Amir Temur</h3>
+                    <p>9 aprel 1336 – Buyuk hukmdor va sarkarda.</p>
+                    <a href="amir-temur.html" class="card-btn">Batafsil →</a>
+                </div>
+            </div>
+
+            <div class="card" data-category="astronom">
+                <div class="card-img-wrap">
+                    <img src="../imges/mirzo-ulugbek.jfif" alt="Mirzo Ulug'bek">
+                </div>
+                <div class="card-body">
+                    <span class="card-category">Astronomlar</span>
+                    <h3>Mirzo Ulug'bek</h3>
+                    <p>22 mart 1394 – Buyuk astronom va matematik.</p>
+                    <a href="mirzo-ulugbek.html" class="card-btn">Batafsil →</a>
+                </div>
+            </div>
+
+            <div class="card" data-category="olim">
+                <div class="card-img-wrap">
+                    <img src="../imges/abu-rayhon-beruniy.jfif" alt="Abu Rayhon Beruniy">
+                </div>
+                <div class="card-body">
+                    <span class="card-category">Olimlar</span>
+                    <h3>Abu Rayhon Beruniy</h3>
+                    <p>4 sentyabr 973 – Buyuk olim va faylasuf.</p>
+                    <a href="abu-rayhon-beruniy.html" class="card-btn">Batafsil →</a>
+                </div>
+            </div>
+
+            <div class="card" data-category="olim">
+                <div class="card-img-wrap">
+                    <img src="../imges/abu-ali-ibn-sino.jfif" alt="Abu Ali ibn Sino">
+                </div>
+                <div class="card-body">
+                    <span class="card-category">Olimlar</span>
+                    <h3>Abu Ali ibn Sino</h3>
+                    <p>980-yil – Buyuk tabib, faylasuf va ensiklopedik olim.</p>
+                    <a href="abu-ali-ibn-sino.html" class="card-btn">Batafsil →</a>
+                </div>
+            </div>
+
+            <div class="card" data-category="matematik">
+                <div class="card-img-wrap">
+                    <img src="../imges/al-xorazmiy.jfif" alt="Al-Xorazmiy">
+                </div>
+                <div class="card-body">
+                    <span class="card-category">Matematiklar</span>
+                    <h3>Al-Xorazmiy</h3>
+                    <p>783-yil – Algebra fanining asoschisi, buyuk matematik.</p>
+                    <a href="al-xorazmiy.html" class="card-btn">Batafsil →</a>
+                </div>
+            </div>
+
+            <div class="card" data-category="astronom">
+                <div class="card-img-wrap">
+                    <img src="../imges/ahmad-al-fargoniy.jfif" alt="Ahmad Farg'oniy">
+                </div>
+                <div class="card-body">
+                    <span class="card-category">Astronomlar</span>
+                    <h3>Ahmad Farg'oniy</h3>
+                    <p>797-yil – Mashhur astronom va geograf olim.</p>
+                    <a href="ahmad-fargoniy.html" class="card-btn">Batafsil →</a>
+                </div>
+            </div>
+
+            <div class="card" data-category="tasavvuf">
+                <div class="card-img-wrap">
+                    <img src="../imges/Bahouddin Naqshband.jfif" alt="Bahouddin Naqshband">
+                </div>
+                <div class="card-body">
+                    <span class="card-category">Tasavvuf</span>
+                    <h3>Bahouddin Naqshband</h3>
+                    <p>1318-yil – Tasavvuf ilmining yirik namoyandasi.</p>
+                    <a href="bahouddin-naqshband.html" class="card-btn">Batafsil →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <img src="https://arboblar.uz/frontend/images/logo.png" alt="Arboblar.uz">
+                <p>O'zbekiston arboblariga bag'ishlangan<br>ma'rifiy va ta'limiy resurs.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Sahifalar</h4>
+                <ul>
+                    <li><a href="../index.html">Bosh sahifa</a></li>
+                    <li><a href="../yangiliklar/yangiliklar.html">Yangiliklar</a></li>
+                    <li><a href="arboblar.html">Arboblar</a></li>
+                    <li><a href="../loyha-haqida/loyha_haqida.html">Loyha haqida</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Kategoriyalar</h4>
+                <ul>
+                    <li><a href="#">Shoirlar</a></li>
+                    <li><a href="#">Olimlar</a></li>
+                    <li><a href="#">Hukmdorlar</a></li>
+                    <li><a href="#">Tasavvuf</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Arboblar.uz. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Filter functionality
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const cards = document.querySelectorAll('.card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.dataset.filter;
+                cards.forEach(card => {
+                    if (filter === 'all' || card.dataset.category === filter) {
+                        card.style.display = '';
+                        card.style.animation = 'fadeIn 0.3s ease';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
